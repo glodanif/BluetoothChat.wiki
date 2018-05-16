@@ -74,7 +74,7 @@ Sample: `6#1526373838213#0#nudes.png#46920#1`
 Sample: `7#0#0#`
 
 **8** - notifies that file transfer was canceled
-* `flag` - `1` if pretner canceled transfer
+* `flag` - `1` if partner canceled transfer
 * `uid` - ignored
 * `body` - ignored
 
