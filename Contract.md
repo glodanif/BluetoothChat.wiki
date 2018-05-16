@@ -58,13 +58,13 @@ Sample: `5#1526373838213#1#Edited message`
 
 **6** - notifies that next data in the stream will be a file
 * `flag` - ignored
-* `uid` - ignored
+* `uid` - unique message id
 * `body` - format `{file_name}#{file_size}#{file_type}`
   * `file_name` - file name (must not contain `#`)
   * `file_size` - file size (bytes)
   * `file_type` - `1` for images (only images available right now)
 
-Sample: `6#0#0#nudes.png#46920#1`
+Sample: `6#1526373838213#0#nudes.png#46920#1`
 
 **7** - notifies that file was transfered completely
 * `flag` - ignored
