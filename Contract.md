@@ -1,5 +1,20 @@
-Current version: **1**
+### Current version: **1**
 
+## Version 2
+Fixed issue when image message's `uid` haven't been transferred between devices but generated on each device without any relation.
+
+### Changes:
+**6** - notifies that next data in the stream will be a file
+* `flag` - ignored
+* `uid` - **unique messge id**
+* `body` - format `{file_name}#{file_size}#{file_type}`
+  * `file_name` - file name (must not contain `#`)
+  * `file_size` - file size (bytes)
+  * `file_type` - `1` for images (only images available right now)
+
+Sample: `6#`**1526373838213**`#0#nudes.png#46920#1`
+
+## Version 1
 ### Messages format
 `{type}#{uid}#{flag}#{body}`
 
