@@ -1,4 +1,4 @@
-### Current version: **1**
+### Current version: **2**
 
 ## Version 2
 Fixed issue when image message's `uid` haven't been transferred between devices but generated on each device without any relation.
